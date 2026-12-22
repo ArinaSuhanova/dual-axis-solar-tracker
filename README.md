@@ -3,5 +3,5 @@ Hi! This is my 9th-grade engineering project. I am building a dual-axis solar tr
 ## Simulation Versions (Wokwi)
 1. **v0.1 — Dual-Axis Optical Tracking:** [Open in Wokwi](https://wokwi.com/projects/482859489220466689) — Basic movement following the brightest light on 2 axes.
 2. **v0.2 — Energy-Saving Sleep Mode:** [Open in Wokwi](https://wokwi.com/projects/483110452172243969) — Added average light calculation and servo detachment when it is dark.
-3. **v0.3 — Energy Balance Telemetry:** [Open in Wokwi](https://wokwi.com/projects/482859489220466689) — Added virtual calculation of panel energy, motor consumption, and net energy gain.
+3. **v0.3 — Energy Balance Telemetry:** [Open in Wokwi](https://wokwi.com/projects/483125889816728577) — Added virtual calculation of panel energy, motor consumption, and net energy gain.
 
